@@ -1,6 +1,6 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS - Video Editor
-// Inspired by Kdenlive and OpenShot
+// SigmaOS-native component
 // Provides video editing capabilities
 
 #![no_std]

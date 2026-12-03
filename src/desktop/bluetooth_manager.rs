@@ -1,6 +1,6 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS - Bluetooth Manager
-// Inspired by GNOME Bluetooth and Blueman
+// SigmaOS-native component
 // Provides Bluetooth device management
 
 #![no_std]

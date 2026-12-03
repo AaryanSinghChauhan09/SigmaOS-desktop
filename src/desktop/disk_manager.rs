@@ -1,6 +1,6 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS - Disk Manager
-// Inspired by GNOME Disks and GParted
+// SigmaOS-native component
 // Provides disk and partition management
 
 #![no_std]

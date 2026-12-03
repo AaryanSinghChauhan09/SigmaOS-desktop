@@ -1,6 +1,6 @@
 //! Linux Mint Cinnamon-inspired Desktop Environment
 //!
-//! This module implements desktop environment features inspired by Linux Mint's
+//! This module implements desktop environment features SigmaOS-native component's
 //! Cinnamon desktop, including panels, desklets, themes, extensions, and XApp integration.
 
 #![allow(dead_code)]
@@ -106,7 +106,7 @@ impl CinnamonPanel {
     /// Add an applet to the panel
     /// Create a panel pre-populated with the Linux Mint Cinnamon default
     /// applet set (menu, window list, tray, clock, volume, network, battery),
-    /// inspired by the out-of-box Cinnamon layout.
+    /// SigmaOS-native component
     pub fn with_cinnamon_defaults() -> Self {
         let mut panel = Self::new("main-panel".to_string(), CinnamonPanelPosition::Bottom);
         let defaults = [

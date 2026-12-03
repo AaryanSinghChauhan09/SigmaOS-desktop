@@ -5,7 +5,7 @@ use alloc::vec::Vec;
 
 /// Weather panel component for desktop
 /// Provides text-based weather information display
-/// inspired by Omarchy Linux weather panel
+/// SigmaOS-native component
 
 #[derive(Debug, Clone, PartialEq)]
 pub enum WeatherCondition {

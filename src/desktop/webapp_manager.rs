@@ -1,6 +1,6 @@
 //! WebApp Manager for SigmaOS
 //!
-//! Inspired by Linux Mint's `webapp-manager` (which allows running websites as standalone desktop applications).
+//! SigmaOS-native component's `webapp-manager` (which allows running websites as standalone desktop applications).
 //! Provides:
 //! - Web app configuration with isolated browser profiles (isolated cookies & cache)
 //! - Multi-backend browser selection (Chromium, Firefox, WebKitGTK, SigmaBrowser)

@@ -1,6 +1,6 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS - Mako Notification Daemon
-// Inspired by Mako (https://github.com/emersion/mako)
+// SigmaOS-native component://github.com/emersion/mako)
 // Provides notification daemon for Wayland
 
 #![no_std]

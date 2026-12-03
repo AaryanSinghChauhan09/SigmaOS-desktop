@@ -1,5 +1,5 @@
 // SigmaOS Desktop DesktopWorkspace Manager
-// Inspired by Linux Mint's workspace management and Omarchy's workspace utilities
+// SigmaOS-native component's workspace management and Omarchy's workspace utilities
 
 use std::collections::HashMap;
 

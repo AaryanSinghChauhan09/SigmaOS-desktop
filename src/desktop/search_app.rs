@@ -1,6 +1,6 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS - Search Application
-// Inspired by GNOME Search, Everything, and Recoll
+// SigmaOS-native component
 // Provides fast file and content search
 
 #![no_std]

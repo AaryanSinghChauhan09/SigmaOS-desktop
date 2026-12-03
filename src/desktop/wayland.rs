@@ -1,6 +1,6 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS - Wayland Protocol Core
-// Inspired by Wayland protocol (wayland.xml)
+// SigmaOS-native component
 // Provides core Wayland protocol implementation for display server
 
 #![no_std]

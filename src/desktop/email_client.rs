@@ -1,6 +1,6 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS - Email Client
-// Inspired by Thunderbird and Geary
+// SigmaOS-native component
 // Provides email management
 
 #![no_std]

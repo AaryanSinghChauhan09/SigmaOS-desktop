@@ -1,6 +1,6 @@
 // src/desktop/sovereign_bulky_batch_renamer.rs
 // SigmaOS Sovereign Bulky Batch Renamer Engine
-// Inspired by Linux Mint's Bulky (XApp batch file renamer) — completely re-engineered in Safe Rust & Zig
+// SigmaOS-native component's Bulky (XApp batch file renamer) — completely re-engineered in Safe Rust & Zig
 //
 // Advantages over Linux Mint's Bulky:
 // - Parallel processing over hundreds of thousands of files in milliseconds

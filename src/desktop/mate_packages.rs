@@ -1,6 +1,6 @@
 //! MATE Desktop & Betsy Package Management Innovations for SigmaOS
 //!
-//! Inspired by MATE Desktop, Linux Mint LMDE Betsy, Ubuntu MATE, and Debian.
+//! SigmaOS-native component
 //! Provides MATE panel layout & applet dock management, `apturl` browser protocol handling,
 //! PPA & APT repository management, MATE Software Store catalog searching,
 //! and offline Betsy `.betsy` package bundle export with Merkle tree verification.

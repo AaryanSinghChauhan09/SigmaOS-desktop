@@ -1,5 +1,5 @@
 // SigmaOS Desktop Notification Sound Manager
-// Inspired by Linux Mint's notification sounds and Omarchy's sound feedback
+// SigmaOS-native component's notification sounds and Omarchy's sound feedback
 
 use std::collections::HashMap;
 

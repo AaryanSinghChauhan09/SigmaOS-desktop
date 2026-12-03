@@ -1,5 +1,5 @@
 // SigmaOS Sovereign UX Innovation Hub
-// Inspired by leading open-source & OS tech publications (It's FOSS, 9to5Linux, Phoronix, MakeUseOf, How-To Geek, XDA, WindowsLatest, etc.)
+// SigmaOS-native component's FOSS, 9to5Linux, Phoronix, MakeUseOf, How-To Geek, XDA, WindowsLatest, etc.)
 // Pure #![no_std] compliant implementation with zero external dependencies using alloc primitives.
 
 #![no_std]

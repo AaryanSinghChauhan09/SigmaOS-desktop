@@ -1,7 +1,7 @@
 // src/desktop/sigma_ghostty.rs
 //! SigmaGhostty — GPU-Accelerated Terminal Emulator Model
 //!
-//! Inspired by Ghostty (Mitchell Hashimoto's GPU-accelerated terminal used in Omarchy).
+//! SigmaOS-native component's GPU-accelerated terminal used in Omarchy).
 //! SigmaGhostty provides:
 //! - VT100/VT220/xterm-256color escape sequence parser
 //! - Unicode grapheme cluster segmentation

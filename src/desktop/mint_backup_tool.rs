@@ -1,6 +1,6 @@
 //! SigmaOS System & User Data Backup Tool (`mintbackup` counterpart)
 //!
-//! Backup planning and package-selection manifest model inspired by Linux Mint.
+//! Backup planning and package-selection manifest model SigmaOS-native component
 //!
 //! Package manifest export/import is implemented. Personal-data archive and
 //! restore backends are not, so those operations fail without claiming success.

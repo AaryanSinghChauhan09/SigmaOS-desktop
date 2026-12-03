@@ -1,5 +1,5 @@
 /// SigmaOS Notification Daemon (Phase 4)
-/// Inspired by Linux Mint's notification system.
+/// SigmaOS-native component's notification system.
 use std::string::String;
 use std::vec::Vec;
 

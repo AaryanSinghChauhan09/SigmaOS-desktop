@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS Omarchy Terminal & GameMode Engine (`src/desktop/omarchy_terminal_gamemode.rs`)
 //
 // Native implementation of Omarchy Linux gaming and terminal enhancements:

@@ -1,9 +1,9 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Copyright (c) 2026 SigmaOS Contributors
 
 //! SigmaNotify - System Notification Daemon
 //!
-//! SigmaNotify provides system notification handling for SigmaOS, inspired by libnotify and notify-send from Linux.
+//! SigmaNotify provides system notification handling for SigmaOS, SigmaOS-native component
 
 #![no_std]
 extern crate alloc;

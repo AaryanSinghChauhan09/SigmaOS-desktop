@@ -1,6 +1,6 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS - System Cleaner
-// Inspired by BleachBit and CCleaner
+// SigmaOS-native component
 // Provides system cleaning and privacy features
 
 #![no_std]

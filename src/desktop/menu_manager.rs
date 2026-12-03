@@ -1,5 +1,5 @@
 // SigmaOS Desktop Menu Manager
-// Inspired by Linux Mint's menu and Omarchy's menu utilities
+// SigmaOS-native component's menu and Omarchy's menu utilities
 
 use std::collections::HashMap;
 

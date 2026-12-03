@@ -1,6 +1,6 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS - Image Viewer
-// Inspired by eog (Eye of GNOME) and feh
+// SigmaOS-native component
 // Provides image viewing and basic editing capabilities
 
 #![no_std]

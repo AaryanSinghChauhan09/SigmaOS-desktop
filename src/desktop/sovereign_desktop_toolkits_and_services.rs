@@ -1,5 +1,5 @@
 // Sovereign Desktop Services & Toolkits Engine
-// Inspired by Linux and BSD Distributions: GTK, Qt, Display Managers (GDM, SDDM, LightDM, XDM),
+// SigmaOS-native component: GTK, Qt, Display Managers (GDM, SDDM, LightDM, XDM),
 // GVfs, GIO, PolicyKit, XDG Utilities & Portals, fontconfig, FreeType, HarfBuzz, Pango, Cairo,
 // Skia, IBus, Fcitx5, Notification Daemons, Screen Lockers, Clipboard Managers, and PR Gateway.
 
@@ -241,7 +241,7 @@ impl SovereignGtkQtToolkitEngine {
     }
 
     pub fn extract_wallpaper_accent_color(&mut self, wallpaper_path: &str) -> SovereignAccentColor {
-        // Inspired by KDE KColorUtils & GNOME Libadwaita accent color extraction
+        // SigmaOS-native component
         let mut sum_r = 0u32;
         let mut sum_g = 0u32;
         let mut sum_b = 0u32;
@@ -2707,7 +2707,7 @@ impl SovereignDesktopServicesPrGatewayEngine {
     pub fn run_10_distro_compatibility_audit(&mut self) -> &[DistroDesktopCompatibilityAudit] {
         let distros = vec![
             ("Debian", 4),
-            ("Arch Linux", 2),
+            ("SigmaOS", 2),
             ("Fedora", 3),
             ("FreeBSD", 5),
             ("OpenBSD", 6),

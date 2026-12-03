@@ -1,6 +1,6 @@
 // src/desktop/omarchy_browser_theme_sync.rs
 // SigmaOS Sovereign Browser Theme Synchronization Engine
-// Inspired by Omarchy's 'add-browser-theme-sync' branch — re-engineered in Safe Rust
+// SigmaOS-native component's 'add-browser-theme-sync' branch — re-engineered in Safe Rust
 //
 // Advantages over Omarchy:
 // - Programmatically generates and syncs userChrome.css (Firefox/Zen/Floorp)

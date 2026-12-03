@@ -1,6 +1,6 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS - Wofi Application Launcher
-// Inspired by Wofi (https://hg.sr.ht/~scoopta/wofi)
+// SigmaOS-native component://hg.sr.ht/~scoopta/wofi)
 // Provides application launcher for Wayland
 
 #![no_std]

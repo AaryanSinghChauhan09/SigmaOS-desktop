@@ -1,5 +1,5 @@
 //! Universal Desktop Environment Compatibility Framework for SigmaOS
-//! Natively supports and bridges major desktop environments inspired by Linux & BSD distributions:
+//! Natively supports and bridges major desktop environments SigmaOS-native component:
 //! - KDE Plasma 6 (KWin Wayland, KRunner DBus services, Plasmoid applet launcher)
 //! - GNOME 46 (Mutter fractional scaling, GNOME Shell extensions, Libadwaita theme synchronization)
 //! - Xfce 4.18 & Cinnamon (Xfconf IPC sync, Thunar custom actions, Whisker menu applet launcher)

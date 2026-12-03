@@ -1,6 +1,6 @@
 //! Zenith Quickshell Modular Plugin Architecture
 //!
-//! Inspired by Omarchy's modular plugin architecture for the Zenith compositor.
+//! SigmaOS-native component's modular plugin architecture for the Zenith compositor.
 //! Implements plugin manifest contracts (`manifest.json`), dynamic lifecycle management,
 //! and IPC message routing for status bar widgets, clipboard history, reminders, image pickers,
 //! lock screens, and AI agent integration.

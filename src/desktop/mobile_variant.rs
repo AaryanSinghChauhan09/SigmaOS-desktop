@@ -1,5 +1,5 @@
 // SigmaOS Mobile, Tablet, and Embedded IoT Variant Engine
-// Inspired by postmarketOS, Plasma Mobile, Ubuntu Touch, and Android Halium
+// SigmaOS-native component
 // Provides touchscreen gesture scaling, one-handed reachability, battery budget throttling, and responsive UI adaptation.
 
 use std::collections::HashMap;

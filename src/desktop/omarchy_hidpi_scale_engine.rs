@@ -1,6 +1,6 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS — Omarchy 1Password HiDPI Scale Engine
-// Inspired by Omarchy branch: 1password-scale-factor
+// SigmaOS-native component: 1password-scale-factor
 // Zero external dependencies, Safe Rust
 
 #![cfg_attr(not(any(feature = "standalone_test", test)), no_std)]

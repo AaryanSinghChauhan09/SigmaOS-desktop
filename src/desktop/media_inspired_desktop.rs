@@ -1,5 +1,5 @@
 // SigmaOS Tech Media & Publication Inspired Desktop Enhancements Engine
-// Inspired by desktop innovations reported on ItsFOSS, 9to5Linux, Phoronix, The New Stack,
+// SigmaOS-native component
 // HowToGeek, XDA-Developers, PCWorld, WindowsCentral, ZDNet, MarkTechPost, HWBusters, etc.
 
 use std::format;

@@ -1,6 +1,6 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS - Password Manager
-// Inspired by Bitwarden and KeePass
+// SigmaOS-native component
 // Provides secure password storage and management
 
 #![no_std]

@@ -1,7 +1,7 @@
 //! SigmaOS-desktop - SigmaOS Component
 //!
 //! Critical system infrastructure component for SigmaOS,
-//! inspired by Arch Linux and Debian architecture.
+//! SigmaOS-native component
 
 pub mod config;
 pub mod desktop;

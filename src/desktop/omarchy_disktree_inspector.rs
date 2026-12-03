@@ -1,6 +1,6 @@
 // src/desktop/omarchy_disktree_inspector.rs
 // SigmaOS Sovereign DiskTree Inspector & Storage Engine
-// Inspired by Omarchy's 'add-disktree' branch — completely re-engineered in Safe Rust
+// SigmaOS-native component's 'add-disktree' branch — completely re-engineered in Safe Rust
 //
 // Advantages over Omarchy:
 // - Direct Btrfs & ZFS CoW extent-sharing awareness (doesn't double-count snapshots)

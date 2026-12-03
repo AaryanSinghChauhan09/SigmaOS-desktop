@@ -1,6 +1,6 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS - Wlogout Logout Screen
-// Inspired by Wlogout (https://github.com/ArtsyMecha/wlogout)
+// SigmaOS-native component://github.com/ArtsyMecha/wlogout)
 // Provides logout screen for Wayland
 
 #![no_std]

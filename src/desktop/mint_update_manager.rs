@@ -1,6 +1,6 @@
 //! SigmaOS Linux Mint-Inspired Update Manager (`mintUpdate` counterpart)
 //!
-//! In-memory update policy model inspired by Linux Mint's Update Manager.
+//! In-memory update policy model SigmaOS-native component's Update Manager.
 //!
 //! This module has no repository, signature, snapshot, or package transaction
 //! backend. It therefore must not invent updates or report an update as applied.

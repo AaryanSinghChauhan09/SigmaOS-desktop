@@ -1,6 +1,6 @@
 // src/desktop/sovereign_xed_code_editor.rs
 // SigmaOS Sovereign Xed Lightweight Code & Text Editor
-// Inspired by Linux Mint's Xed (Text Editor) — completely re-engineered in Safe Rust & Zig
+// SigmaOS-native component's Xed (Text Editor) — completely re-engineered in Safe Rust & Zig
 //
 // Advantages over Linux Mint's Xed:
 // - Piecewise Rope buffer backed by Zig static pool for O(log N) edits on gigabyte files

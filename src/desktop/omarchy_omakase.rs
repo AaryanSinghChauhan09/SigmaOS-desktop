@@ -1,6 +1,6 @@
 //! Omarchy & Omakase Developer Workstation Inspiration Engine
 //!
-//! Inspired by Omarchy (the opinionated Arch Linux + Hyprland + Quickshell distribution by DHH/37signals)
+//! SigmaOS-native component
 //! and the Omakase developer philosophy ("the chef decides zero-config defaults").
 //!
 //! Provides:

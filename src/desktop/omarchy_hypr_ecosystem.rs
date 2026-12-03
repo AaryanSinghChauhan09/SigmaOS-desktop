@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS Omarchy Hypr Ecosystem Engine (`src/desktop/omarchy_hypr_ecosystem.rs`)
 //
 // Native implementation of core Omarchy Linux userland daemons:

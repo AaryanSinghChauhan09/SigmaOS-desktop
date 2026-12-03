@@ -5,7 +5,7 @@ use std::format;
 use std::string::String;
 use std::vec::Vec;
 
-/// Display Power Management Signaling (DPMS) state inspired by X11 / Wayland / BSD xset
+/// Display Power Management Signaling (DPMS) state SigmaOS-native component
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 pub enum DpmsState {
     On,

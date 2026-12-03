@@ -1,5 +1,5 @@
 // SigmaOS Desktop Recent Files Manager
-// Inspired by Linux Mint's recent files tracker and Omarchy's recent documents
+// SigmaOS-native component's recent files tracker and Omarchy's recent documents
 
 use std::collections::HashMap;
 use std::path::PathBuf;

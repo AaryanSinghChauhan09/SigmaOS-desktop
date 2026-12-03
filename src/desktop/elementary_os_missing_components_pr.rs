@@ -1,9 +1,9 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS Elementary Linux Missing Components Suite
 //! (`src/desktop/elementary_os_missing_components_pr.rs`)
 //!
 //! Provides implementations and Pull Request (PR) proposals for missing components
-//! inspired by official elementary OS GitHub repositories:
+//! SigmaOS-native component:
 //!
 //! 1. `elementary/music`: Music Player Engine with MPRIS D-Bus controls, ID3 tag indexing, playlist queue, and smart playlists.
 //! 2. `elementary/terminal`: Pantheon Terminal with tab management, process completion notifications, title detection, and palette themes.

@@ -1,6 +1,6 @@
 //! Display Manager
 //!
-//! Display and login session management inspired by Linux Mint's MDM and
+//! Display and login session management SigmaOS-native component's MDM and
 //! Omarchy's login system, supporting user authentication, session selection,
 //! and display server management.
 

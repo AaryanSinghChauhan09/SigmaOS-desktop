@@ -772,7 +772,7 @@ impl SovereignDesktopServicesV75PrGatewayEngine {
             "Debian",
             "Ubuntu",
             "Fedora",
-            "Arch Linux",
+            "SigmaOS",
             "Alpine Linux",
             "FreeBSD",
             "OpenBSD",

@@ -1,5 +1,5 @@
 // SigmaOS Wallpaper Manager
-// Inspired by Linux Mint's wallpaper settings and Omarchy's wallpaper utilities
+// SigmaOS-native component's wallpaper settings and Omarchy's wallpaper utilities
 
 use std::collections::HashMap;
 use std::path::PathBuf;

@@ -1,7 +1,7 @@
 // src/desktop/sigma_quickshell.rs
 //! SigmaOS Quickshell — Dynamic QML-inspired Desktop Shell Framework
 //!
-//! Inspired by Omarchy's use of Quickshell (DHH's opinionated Qt shell for Hyprland).
+//! SigmaOS-native component's use of Quickshell (DHH's opinionated Qt shell for Hyprland).
 //! SigmaOS implements a similar philosophy in pure Rust with zero Qt dependency:
 //! — Widget declarations are pure Rust structs (no XML/QML)
 //! — Hot-reload via inotify watch on config files

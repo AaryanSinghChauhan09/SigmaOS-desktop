@@ -1,6 +1,6 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS - Screen Recorder
-// Inspired by OBS Studio and SimpleScreenRecorder
+// SigmaOS-native component
 // Provides screen recording functionality
 
 #![no_std]

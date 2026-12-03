@@ -1,6 +1,6 @@
 //! Sovereign X11 Desktop Environment Abstractions & Compatibility Engines for SigmaOS
 //!
-//! Implements `#![no_std]` compliant X11 desktop environment engines inspired by XFCE, Openbox, i3, MATE, and LXQt:
+//! Implements `#![no_std]` compliant X11 desktop environment engines SigmaOS-native component:
 //! - EWMH/ICCCM Sovereign X11 Window Manager Engine (`SovereignX11WindowManagerEngine`)
 //! - Desktop Taskbar, System Tray (_NET_SYSTEM_TRAY_S0), & Status Applets Panel Engine (`SovereignX11DesktopPanelEngine`)
 //! - X11 Extension Dispatch Engine for RANDR, Composite, DAMAGE, RENDER, & XINPUT2 (`SovereignX11ExtensionDispatchEngine`)

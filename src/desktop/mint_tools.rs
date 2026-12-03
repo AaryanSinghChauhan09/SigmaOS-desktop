@@ -1,6 +1,6 @@
 // SigmaOS Linux Mint Parity Tools
 // Implements Linux Mint-style desktop utilities for SigmaOS
-// Inspired by Linux Mint's user-friendly system tools
+// SigmaOS-native component's user-friendly system tools
 
 extern crate alloc;
 

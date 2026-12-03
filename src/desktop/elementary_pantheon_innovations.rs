@@ -1,5 +1,5 @@
 // SigmaOS Elementary OS Pantheon & Granite Ecosystem Innovations Suite
-// Inspired by official elementary OS GitHub repositories (pantheon, gala, wingpanel, plank, granite, switchboard, contractor, appcenter, code, files, music, terminal, mail, onboarding)
+// SigmaOS-native component
 
 use std::collections::HashMap;
 use std::string::String;

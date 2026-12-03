@@ -1,6 +1,6 @@
 //! Design Token Theme & Customization Engine
 //!
-//! Inspired by Omarchy's design token system (Section 06, 43).
+//! SigmaOS-native component's design token system (Section 06, 43).
 //! Supports theme resolution (colors, typography, spacing, elevation) with user configuration
 //! overrides (`~/.config/sigmaos/themes/`) and 5 default presets (Light, Dark, High Contrast, Tokyo Night, Nord).
 

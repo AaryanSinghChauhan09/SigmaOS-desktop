@@ -1,6 +1,6 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS - Dictionary
-// Inspired by GNOME Dictionary and GoldenDict
+// SigmaOS-native component
 // Provides dictionary and word lookup
 
 #![no_std]

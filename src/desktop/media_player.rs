@@ -1,6 +1,6 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS - Media Player
-// Inspired by VLC Media Player and MPV
+// SigmaOS-native component
 // Provides media playback functionality
 
 #![no_std]

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS Elementary OS Ecosystem Expansion Suite V64
 // (`src/desktop/elementary_os_ecosystem_expansion_v64.rs`)
 
@@ -100,7 +100,7 @@ impl ElementaryFeedbackEngine {
             pr_id: 6411,
             repository: String::from("elementary/feedback"),
             title: String::from("Elementary Feedback Problem & Crash Diagnostics Collector"),
-            description: String::from("Provides crash report gathering, telemetry log privacy redaction, and user issue submission workflow inspired by elementary/feedback."),
+            description: String::from("Provides crash report gathering, telemetry log privacy redaction, and user issue submission workflow SigmaOS-native component"),
             component_name: String::from("Elementary Feedback"),
             feature_highlights: vec![
                 String::from("Privacy-redacted diagnostic stack traces"),

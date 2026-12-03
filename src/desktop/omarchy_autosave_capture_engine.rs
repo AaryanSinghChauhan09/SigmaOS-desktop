@@ -1,6 +1,6 @@
 // src/desktop/omarchy_autosave_capture_engine.rs
 // SigmaOS Sovereign Autosave Capture & Annotation Engine
-// Inspired by Omarchy's 'autosave-captures' branch — completely re-engineered in Safe Rust
+// SigmaOS-native component's 'autosave-captures' branch — completely re-engineered in Safe Rust
 //
 // Advantages over Omarchy:
 // - Direct DMA-BUF zero-copy screen capture via Wayland wlr-screencopy protocol

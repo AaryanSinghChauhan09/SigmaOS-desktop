@@ -4,7 +4,7 @@ use std::vec;
 use std::vec::Vec;
 
 /// Sovereign Universal Desktop Navigation Engine for SigmaOS
-/// Inspired by Linux & BSD desktop navigation paradigms:
+/// SigmaOS-native component:
 /// - GNOME Shell / Pop!_OS COSMIC App Launcher
 /// - KDE KRunner / Rofi Universal Command HUD
 /// - Ranger / Dolphin Miller Column Spatial File Manager Navigation

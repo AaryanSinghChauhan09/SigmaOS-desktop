@@ -1,6 +1,6 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS - Terminal Emulator
-// Inspired by GNOME Terminal
+// SigmaOS-native component
 // Provides terminal emulation and shell integration
 
 #![no_std]

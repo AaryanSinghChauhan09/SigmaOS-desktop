@@ -1,6 +1,6 @@
 // src/desktop/omarchy_chord_rebind_engine.rs
 // SigmaOS Sovereign Modal Keychording & Input Rebind Engine
-// Inspired by Omarchy's 'add-hyprland-rebind' branch — completely re-engineered in Safe Rust
+// SigmaOS-native component's 'add-hyprland-rebind' branch — completely re-engineered in Safe Rust
 //
 // Advantages over Omarchy:
 // - Leader key sequences (e.g. Space-f-f for find file, Space-b-d for buffer delete)

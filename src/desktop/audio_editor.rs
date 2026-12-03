@@ -1,6 +1,6 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS - Audio Editor
-// Inspired by Audacity and Ardour
+// SigmaOS-native component
 // Provides audio editing capabilities
 
 #![no_std]

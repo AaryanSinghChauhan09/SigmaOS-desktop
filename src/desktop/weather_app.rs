@@ -1,6 +1,6 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS - Weather Application
-// Inspired by GNOME Weather and Weather Underground
+// SigmaOS-native component
 // Provides weather information and forecasts
 
 #![no_std]

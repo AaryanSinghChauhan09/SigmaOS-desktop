@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS Omarchy Media & Capture Tools Engine (`src/desktop/omarchy_media_tools.rs`)
 //
 // Native implementation of Omarchy Linux desktop media and screencopy tools:

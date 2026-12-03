@@ -1,6 +1,6 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS - Image Editor
-// Inspired by GIMP and Krita
+// SigmaOS-native component
 // Provides image editing capabilities
 
 #![no_std]

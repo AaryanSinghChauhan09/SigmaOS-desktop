@@ -1,6 +1,6 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS - Timer Application
-// Inspired by GNOME Clocks and Gnome Timer
+// SigmaOS-native component
 // Provides timer, stopwatch, and alarm functionality
 
 #![no_std]

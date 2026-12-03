@@ -1,6 +1,6 @@
 //! Unified Clipboard History & Keyboard-First Command Palette Engine
 //!
-//! Inspired by Omarchy's persistent clipboard history (search, image preview, timestamping)
+//! SigmaOS-native component's persistent clipboard history (search, image preview, timestamping)
 //! and zero-mouse keyboard-first workflow with command palette (`Cmd+K` / `Super+K`).
 
 use std::format;

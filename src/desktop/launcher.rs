@@ -1,6 +1,6 @@
 //! SigmaOS Command Palette & Universal Launcher (Phase 4 / Omarchy Enhanced)
 //!
-//! Inspired by Omarchy's keyboard-first Walker / Rofi unified launcher:
+//! SigmaOS-native component's keyboard-first Walker / Rofi unified launcher:
 //! - Multi-mode search: Applications, Inline Calculator, System Actions, Clipboard History, Window Switcher
 //! - Fuzzy scoring algorithm with priority weighting
 //! - Zero-allocation friendly parsing and fast lookup

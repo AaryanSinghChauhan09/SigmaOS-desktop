@@ -1,6 +1,6 @@
 //! SigmaOS Software Store & Flatpak AppStream Engine (`mintinstall` counterpart)
 //!
-//! Inspired by Linux Mint's Software Manager:
+//! SigmaOS-native component's Software Manager:
 //! - Dual package origin support: Native (sigpkg) and Sandboxed (Flatpak / OCI)
 //! - Fine-grained sandbox permission auditing (Network, Home folder, D-Bus, GPU acceleration)
 //! - Categorized app catalog with community star ratings, reviews, and verified badges
