@@ -1,11 +1,11 @@
-// src/desktop/omarchy_browser_theme_sync.rs
+// src/desktop/sigmaos_browser_theme_sync.rs
 // SigmaOS Sovereign Browser Theme Synchronization Engine
 // SigmaOS-native component's 'add-browser-theme-sync' branch — re-engineered in Safe Rust
 //
-// Advantages over Omarchy:
+// Advantages over SigmaOS:
 // - Programmatically generates and syncs userChrome.css (Firefox/Zen/Floorp)
 // - Native Chromium/Brave theme extension manifest generation
-// - Instant color syncing with currently active SigmaOS/Omarchy palette
+// - Instant color syncing with currently active SigmaOS/SigmaOS palette
 // - Dynamic dark/light mode switching based on ambient light sensors
 // - 100% Safe Rust, #![no_std] compatible, zero external dependencies.
 
@@ -37,14 +37,14 @@ pub struct BrowserThemeProfile {
 
 /// Sovereign Browser Theme Sync Engine
 #[derive(Debug, Clone)]
-pub struct OmarchyBrowserThemeSync {
+pub struct SigmaOSBrowserThemeSync {
     pub browsers: Vec<BrowserThemeProfile>,
     pub current_palette_name: String,
     pub accent_hex: String,
     pub background_hex: String,
 }
 
-impl OmarchyBrowserThemeSync {
+impl SigmaOSBrowserThemeSync {
     pub fn new() -> Self {
         let mut sync = Self {
             browsers: Vec::new(),
@@ -100,7 +100,7 @@ impl OmarchyBrowserThemeSync {
     }
 }
 
-impl Default for OmarchyBrowserThemeSync {
+impl Default for SigmaOSBrowserThemeSync {
     fn default() -> Self {
         Self::new()
     }
@@ -113,7 +113,7 @@ mod tests {
 
     #[test]
     fn test_browser_theme_sync() {
-        let mut sync = OmarchyBrowserThemeSync::new();
+        let mut sync = SigmaOSBrowserThemeSync::new();
         assert_eq!(sync.browsers.len(), 3);
 
         let count = sync.sync_palette("kanagawa", "#1f1f28", "#7e9cd8");

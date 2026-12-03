@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
-// SigmaOS Omarchy Hypr Ecosystem Engine (`src/desktop/omarchy_hypr_ecosystem.rs`)
+// SigmaOS SigmaOS Hypr Ecosystem Engine (`src/desktop/sigmaos_hypr_ecosystem.rs`)
 //
-// Native implementation of core Omarchy Linux userland daemons:
+// Native implementation of core SigmaOS Linux userland daemons:
 // - Hyprsunset: Gamma & blue light temperature controller
 // - Hypridle: Dynamic idle event governor & DPMS blanker
 // - Hyprlock: Wayland lockscreen shield with zeroized auth memory
@@ -295,17 +295,17 @@ impl Default for CliphistClipboardEngine {
 }
 
 // ============================================================================
-// MASTER OMARCHY HYPR ECOSYSTEM HARMONY SUITE
+// MASTER SIGMAOS HYPR ECOSYSTEM HARMONY SUITE
 // ============================================================================
 
-pub struct SovereignOmarchyHyprEcosystem {
+pub struct SovereignSigmaOSHyprEcosystem {
     pub nightlight: HyprsunsetNightLightEngine,
     pub idle_governor: HypridleTimeoutGovernor,
     pub lockscreen: HyprlockScreenShieldEngine,
     pub clipboard: CliphistClipboardEngine,
 }
 
-impl SovereignOmarchyHyprEcosystem {
+impl SovereignSigmaOSHyprEcosystem {
     pub fn new() -> Self {
         Self {
             nightlight: HyprsunsetNightLightEngine::new(),
@@ -320,7 +320,7 @@ impl SovereignOmarchyHyprEcosystem {
     }
 }
 
-impl Default for SovereignOmarchyHyprEcosystem {
+impl Default for SovereignSigmaOSHyprEcosystem {
     fn default() -> Self {
         Self::new()
     }
@@ -377,7 +377,7 @@ mod tests {
 
     #[test]
     fn test_ecosystem_master() {
-        let eco = SovereignOmarchyHyprEcosystem::new();
+        let eco = SovereignSigmaOSHyprEcosystem::new();
         assert!(eco.health_check());
     }
 }

@@ -359,7 +359,7 @@ impl SigmaQuickshell {
         self.widgets.remove(id).is_some()
     }
 
-    /// Create a default top panel widget (Omarchy-inspired layout)
+    /// Create a default top panel widget (SigmaOS-inspired layout)
     pub fn default_top_panel() -> ShellWidget {
         ShellWidget {
             id: "top-panel".to_string(),

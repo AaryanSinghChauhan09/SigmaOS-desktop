@@ -1,6 +1,6 @@
 //! Applications Manager
 //!
-//! Application management system SigmaOS-native component's mintinstall and Omarchy's
+//! Application management system SigmaOS-native component's mintinstall and SigmaOS's
 //! applications system, supporting installation, removal, and management of desktop applications.
 
 use std::collections::HashMap;

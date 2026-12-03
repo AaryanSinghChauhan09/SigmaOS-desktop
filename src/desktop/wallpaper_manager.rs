@@ -1,5 +1,5 @@
 // SigmaOS Wallpaper Manager
-// SigmaOS-native component's wallpaper settings and Omarchy's wallpaper utilities
+// SigmaOS-native component's wallpaper settings and SigmaOS's wallpaper utilities
 
 use std::collections::HashMap;
 use std::path::PathBuf;

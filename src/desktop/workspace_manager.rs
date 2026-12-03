@@ -1,5 +1,5 @@
 // SigmaOS Desktop DesktopWorkspace Manager
-// SigmaOS-native component's workspace management and Omarchy's workspace utilities
+// SigmaOS-native component's workspace management and SigmaOS's workspace utilities
 
 use std::collections::HashMap;
 

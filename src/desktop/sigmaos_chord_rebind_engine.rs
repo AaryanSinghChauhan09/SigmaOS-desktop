@@ -1,8 +1,8 @@
-// src/desktop/omarchy_chord_rebind_engine.rs
+// src/desktop/sigmaos_chord_rebind_engine.rs
 // SigmaOS Sovereign Modal Keychording & Input Rebind Engine
 // SigmaOS-native component's 'add-hyprland-rebind' branch — completely re-engineered in Safe Rust
 //
-// Advantages over Omarchy:
+// Advantages over SigmaOS:
 // - Leader key sequences (e.g. Space-f-f for find file, Space-b-d for buffer delete)
 // - Submap modes (Resize mode, Window layout mode, Media control mode)
 // - Per-application window class chord context filtering
@@ -36,14 +36,14 @@ pub struct ChordBinding {
 
 /// Sovereign Modal Keychord and Rebind Engine
 #[derive(Debug, Clone)]
-pub struct OmarchyChordRebindEngine {
+pub struct SigmaOSChordRebindEngine {
     pub bindings: BTreeMap<String, ChordBinding>,
     pub active_submap: Option<String>,
     pub leader_key: String,
     pub sequence_buffer: Vec<String>,
 }
 
-impl OmarchyChordRebindEngine {
+impl SigmaOSChordRebindEngine {
     pub fn new() -> Self {
         let mut engine = Self {
             bindings: BTreeMap::new(),
@@ -122,7 +122,7 @@ impl OmarchyChordRebindEngine {
     }
 }
 
-impl Default for OmarchyChordRebindEngine {
+impl Default for SigmaOSChordRebindEngine {
     fn default() -> Self {
         Self::new()
     }
@@ -135,7 +135,7 @@ mod tests {
 
     #[test]
     fn test_chord_rebind_and_sequences() {
-        let mut engine = OmarchyChordRebindEngine::new();
+        let mut engine = SigmaOSChordRebindEngine::new();
         assert!(engine.bindings.len() >= 3);
 
         // Sequence: Space -> f -> f

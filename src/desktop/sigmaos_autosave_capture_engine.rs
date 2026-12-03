@@ -1,8 +1,8 @@
-// src/desktop/omarchy_autosave_capture_engine.rs
+// src/desktop/sigmaos_autosave_capture_engine.rs
 // SigmaOS Sovereign Autosave Capture & Annotation Engine
 // SigmaOS-native component's 'autosave-captures' branch — completely re-engineered in Safe Rust
 //
-// Advantages over Omarchy:
+// Advantages over SigmaOS:
 // - Direct DMA-BUF zero-copy screen capture via Wayland wlr-screencopy protocol
 // - Background asynchronous WebP / PNG compression
 // - Immediate automatic clipboard synchronization
@@ -38,7 +38,7 @@ pub struct CapturedImageRecord {
 
 /// Sovereign Autosave Capture Engine
 #[derive(Debug, Clone)]
-pub struct OmarchyAutosaveCaptureEngine {
+pub struct SigmaOSAutosaveCaptureEngine {
     pub storage_directory: String,
     pub auto_copy_clipboard: bool,
     pub auto_ocr_text: bool,
@@ -46,7 +46,7 @@ pub struct OmarchyAutosaveCaptureEngine {
     pub next_capture_id: u64,
 }
 
-impl OmarchyAutosaveCaptureEngine {
+impl SigmaOSAutosaveCaptureEngine {
     pub fn new(dir: &str) -> Self {
         Self {
             storage_directory: dir.into(),
@@ -86,7 +86,7 @@ impl OmarchyAutosaveCaptureEngine {
     }
 }
 
-impl Default for OmarchyAutosaveCaptureEngine {
+impl Default for SigmaOSAutosaveCaptureEngine {
     fn default() -> Self {
         Self::new("/home/user/Pictures/Screenshots")
     }
@@ -99,7 +99,7 @@ mod tests {
 
     #[test]
     fn test_autosave_capture() {
-        let mut engine = OmarchyAutosaveCaptureEngine::new("/tmp/captures");
+        let mut engine = SigmaOSAutosaveCaptureEngine::new("/tmp/captures");
         let rec = engine.capture_screen(CaptureTarget::FullScreen);
         assert_eq!(rec.capture_id, 1);
         assert!(rec.filename.contains("/tmp/captures/capture_0001.webp"));

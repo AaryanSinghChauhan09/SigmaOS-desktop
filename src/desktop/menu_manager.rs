@@ -1,5 +1,5 @@
 // SigmaOS Desktop Menu Manager
-// SigmaOS-native component's menu and Omarchy's menu utilities
+// SigmaOS-native component's menu and SigmaOS's menu utilities
 
 use std::collections::HashMap;
 

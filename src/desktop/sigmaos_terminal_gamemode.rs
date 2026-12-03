@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
-// SigmaOS Omarchy Terminal & GameMode Engine (`src/desktop/omarchy_terminal_gamemode.rs`)
+// SigmaOS SigmaOS Terminal & GameMode Engine (`src/desktop/sigmaos_terminal_gamemode.rs`)
 //
-// Native implementation of Omarchy Linux gaming and terminal enhancements:
+// Native implementation of SigmaOS Linux gaming and terminal enhancements:
 // - GameMode: Dynamic CPU governor, I/O priority tuning, screensaver inhibitor
 // - Starship: Fast contextual prompt generator with Git branch status
 // - TerminalGlyphBuffer: Cell matrix with ANSI Truecolor RGB attributes
@@ -220,16 +220,16 @@ impl Default for TerminalGlyphBufferEngine {
 }
 
 // ============================================================================
-// MASTER OMARCHY TERMINAL & GAMING HARMONY SUITE
+// MASTER SIGMAOS TERMINAL & GAMING HARMONY SUITE
 // ============================================================================
 
-pub struct SovereignOmarchyTerminalSuite {
+pub struct SovereignSigmaOSTerminalSuite {
     pub gamemode: GameModeGovernorEngine,
     pub starship: StarshipPromptEngine,
     pub terminal_buffer: TerminalGlyphBufferEngine,
 }
 
-impl SovereignOmarchyTerminalSuite {
+impl SovereignSigmaOSTerminalSuite {
     pub fn new() -> Self {
         Self {
             gamemode: GameModeGovernorEngine::new(),
@@ -243,7 +243,7 @@ impl SovereignOmarchyTerminalSuite {
     }
 }
 
-impl Default for SovereignOmarchyTerminalSuite {
+impl Default for SovereignSigmaOSTerminalSuite {
     fn default() -> Self {
         Self::new()
     }
@@ -287,7 +287,7 @@ mod tests {
 
     #[test]
     fn test_terminal_suite_readiness() {
-        let suite = SovereignOmarchyTerminalSuite::new();
+        let suite = SovereignSigmaOSTerminalSuite::new();
         assert!(suite.verify_readiness());
     }
 }

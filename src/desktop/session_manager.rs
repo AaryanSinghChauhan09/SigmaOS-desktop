@@ -1,5 +1,5 @@
 // SigmaOS Session Manager
-// SigmaOS-native component's session management and Omarchy's session utilities
+// SigmaOS-native component's session management and SigmaOS's session utilities
 
 use std::collections::HashMap;
 use std::time::{SystemTime, UNIX_EPOCH};

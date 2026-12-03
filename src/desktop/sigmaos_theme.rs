@@ -127,15 +127,15 @@ impl Theme {
     }
 }
 
-/// Omarchy Theme Manager
+/// SigmaOS Theme Manager
 #[derive(Debug)]
-pub struct OmarchyThemeManager {
+pub struct SigmaOSThemeManager {
     pub themes: Vec<Theme>,
     pub active_theme: Option<String>,
     pub theme_history: Vec<String>,
 }
 
-impl OmarchyThemeManager {
+impl SigmaOSThemeManager {
     pub fn new() -> Self {
         Self {
             themes: Vec::new(),
@@ -254,7 +254,7 @@ impl OmarchyThemeManager {
     }
 }
 
-impl Default for OmarchyThemeManager {
+impl Default for SigmaOSThemeManager {
     fn default() -> Self {
         Self::new()
     }
@@ -484,7 +484,7 @@ mod tests {
 
     #[test]
     fn test_theme_manager() {
-        let mut mgr = OmarchyThemeManager::new();
+        let mut mgr = SigmaOSThemeManager::new();
         mgr.create_default_themes();
         assert_eq!(mgr.themes.len(), 2);
         assert!(mgr.set_active_theme("dark".to_string()).is_ok());

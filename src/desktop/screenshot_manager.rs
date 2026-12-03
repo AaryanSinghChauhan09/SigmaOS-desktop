@@ -1,5 +1,5 @@
 // SigmaOS Desktop Screenshot Manager
-// SigmaOS-native component's screenshot tool and Omarchy's screenshot utilities
+// SigmaOS-native component's screenshot tool and SigmaOS's screenshot utilities
 
 use std::collections::HashMap;
 use std::path::PathBuf;

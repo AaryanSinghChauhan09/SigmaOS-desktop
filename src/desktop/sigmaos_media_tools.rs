@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
-// SigmaOS Omarchy Media & Capture Tools Engine (`src/desktop/omarchy_media_tools.rs`)
+// SigmaOS SigmaOS Media & Capture Tools Engine (`src/desktop/sigmaos_media_tools.rs`)
 //
-// Native implementation of Omarchy Linux desktop media and screencopy tools:
+// Native implementation of SigmaOS Linux desktop media and screencopy tools:
 // - Grimblast: Wayland screenshot tool with area selection and clipboard pipe
 // - BrightnessBacklight: Exponential backlight dimmer with DDC/CI I2C support
 // - WireplumberAudioPolicy: PipeWire audio node graph routing & sink priority
@@ -311,17 +311,17 @@ impl Default for WfRecorderScreencastEngine {
 }
 
 // ============================================================================
-// MASTER OMARCHY MEDIA & CAPTURE SUITE
+// MASTER SIGMAOS MEDIA & CAPTURE SUITE
 // ============================================================================
 
-pub struct SovereignOmarchyMediaSuite {
+pub struct SovereignSigmaOSMediaSuite {
     pub screenshot: GrimblastScreenshotEngine,
     pub backlight: BrightnessBacklightEngine,
     pub audio_policy: WireplumberAudioPolicyEngine,
     pub screencast: WfRecorderScreencastEngine,
 }
 
-impl SovereignOmarchyMediaSuite {
+impl SovereignSigmaOSMediaSuite {
     pub fn new() -> Self {
         Self {
             screenshot: GrimblastScreenshotEngine::new(),
@@ -336,7 +336,7 @@ impl SovereignOmarchyMediaSuite {
     }
 }
 
-impl Default for SovereignOmarchyMediaSuite {
+impl Default for SovereignSigmaOSMediaSuite {
     fn default() -> Self {
         Self::new()
     }
@@ -385,7 +385,7 @@ mod tests {
 
     #[test]
     fn test_media_suite_readiness() {
-        let suite = SovereignOmarchyMediaSuite::new();
+        let suite = SovereignSigmaOSMediaSuite::new();
         assert!(suite.verify_readiness());
     }
 }

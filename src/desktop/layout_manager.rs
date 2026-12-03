@@ -1,5 +1,5 @@
 // SigmaOS Desktop Layout Manager
-// SigmaOS-native component's workspace management and Omarchy's layout utilities
+// SigmaOS-native component's workspace management and SigmaOS's layout utilities
 
 use std::collections::HashMap;
 

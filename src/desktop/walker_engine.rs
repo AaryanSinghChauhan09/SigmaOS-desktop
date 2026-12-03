@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
-// SigmaOS Sovereign Walker Launcher Engine (Omarchy Walker Parity)
-// SigmaOS-native component://github.com/omacom/walker
+// SigmaOS Sovereign Walker Launcher Engine (SigmaOS Walker Parity)
+// SigmaOS-native component://github.com/AaryanSinghChauhan09/walker
 //
 // Implements:
 // - High-speed fuzzy string matching & scoring algorithm

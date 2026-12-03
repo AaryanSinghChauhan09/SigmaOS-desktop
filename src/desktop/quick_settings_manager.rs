@@ -1,5 +1,5 @@
 // SigmaOS Quick Settings Manager
-// SigmaOS-native component's quick settings and Omarchy's control center utilities
+// SigmaOS-native component's quick settings and SigmaOS's control center utilities
 
 use std::collections::HashMap;
 

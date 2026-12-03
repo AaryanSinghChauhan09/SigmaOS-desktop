@@ -36,7 +36,7 @@ media = ["sigmaos-media-player", "sigmaos-screen-recorder"]
 development = ["sigmaos-code", "sigmaos-terminal-tabs"]
 accessibility = ["sigmaos-screen-reader", "sigmaos-magnifier"]
 
-# Documented defaults (Omarchy-style opinionated config)
+# Documented defaults (SigmaOS-style opinionated config)
 [defaults]
 keymap = "us"
 autostart_shell = true

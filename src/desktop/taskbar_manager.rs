@@ -1,5 +1,5 @@
 // SigmaOS Taskbar Manager
-// SigmaOS-native component's panel/taskbar and Omarchy's taskbar utilities
+// SigmaOS-native component's panel/taskbar and SigmaOS's taskbar utilities
 
 use std::collections::HashMap;
 

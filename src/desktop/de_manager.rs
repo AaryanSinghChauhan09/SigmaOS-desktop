@@ -1,5 +1,5 @@
 // SigmaOS Desktop Environment Manager
-// SigmaOS-native component's desktop environment settings and Omarchy's DE utilities
+// SigmaOS-native component's desktop environment settings and SigmaOS's DE utilities
 
 use std::collections::HashMap;
 

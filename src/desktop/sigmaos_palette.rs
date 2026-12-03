@@ -194,7 +194,7 @@ impl CmdKCommandPaletteEngine {
         });
         self.items.push(CommandPaletteItem {
             id: "cmd.toggle_theme_dark".to_string(),
-            title: "Theme: Switch to Omarchy Dark / TokyoNight".to_string(),
+            title: "Theme: Switch to SigmaOS Dark / TokyoNight".to_string(),
             category: "Appearance".to_string(),
             hotkey_shortcut: Some("Super+T".to_string()),
             action: PaletteActionType::ToggleThemePreset("TokyoNight".to_string()),

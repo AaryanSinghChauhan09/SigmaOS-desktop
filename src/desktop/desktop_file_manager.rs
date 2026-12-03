@@ -1,6 +1,6 @@
 //! File Manager
 //!
-//! File management system SigmaOS-native component's Nemo and Omarchy's file utilities,
+//! File management system SigmaOS-native component's Nemo and SigmaOS's file utilities,
 //! supporting file operations, navigation, and file type handling.
 
 use std::collections::HashMap;

@@ -1,5 +1,5 @@
 // SigmaOS Desktop Display Resolution Manager
-// SigmaOS-native component's display settings and Omarchy's display utilities
+// SigmaOS-native component's display settings and SigmaOS's display utilities
 
 use std::collections::HashMap;
 

@@ -1,5 +1,5 @@
 // SigmaOS Screen Brightness Manager
-// SigmaOS-native component's brightness settings and Omarchy's display utilities
+// SigmaOS-native component's brightness settings and SigmaOS's display utilities
 
 use std::collections::HashMap;
 

@@ -1,5 +1,5 @@
 // SigmaOS Desktop Accessibility Manager
-// SigmaOS-native component's accessibility tools and Omarchy's accessibility features
+// SigmaOS-native component's accessibility tools and SigmaOS's accessibility features
 
 use std::collections::HashMap;
 

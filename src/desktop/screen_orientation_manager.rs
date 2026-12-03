@@ -1,5 +1,5 @@
 // SigmaOS Desktop Screen Orientation Manager
-// SigmaOS-native component's display rotation and Omarchy's orientation utilities
+// SigmaOS-native component's display rotation and SigmaOS's orientation utilities
 
 use std::collections::HashMap;
 

@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
-// SigmaOS — Omarchy 1Password HiDPI Scale Engine
+// SigmaOS — SigmaOS 1Password HiDPI Scale Engine
 // SigmaOS-native component: 1password-scale-factor
 // Zero external dependencies, Safe Rust
 
@@ -52,14 +52,14 @@ pub struct ScaleTarget {
     pub xwayland_dpi_override: u32,
 }
 
-/// SigmaOS HiDPI Scale Engine — surpasses Omarchy's 1password-scale-factor
-pub struct OmarchyHiDpiScaleEngine {
+/// SigmaOS HiDPI Scale Engine — surpasses SigmaOS's 1password-scale-factor
+pub struct SigmaOSHiDpiScaleEngine {
     global_scale: HiDpiScale,
     targets: [Option<ScaleTarget>; 16],
     target_count: usize,
 }
 
-impl OmarchyHiDpiScaleEngine {
+impl SigmaOSHiDpiScaleEngine {
     pub fn new() -> Self {
         Self {
             global_scale: HiDpiScale::Scale2x,
@@ -141,7 +141,7 @@ mod tests {
 
     #[test]
     fn test_hidpi_scale_engine() {
-        let mut engine = OmarchyHiDpiScaleEngine::new();
+        let mut engine = SigmaOSHiDpiScaleEngine::new();
 
         // Default scale is 2x
         assert_eq!(engine.global_scale.factor_frac(), (2, 1));

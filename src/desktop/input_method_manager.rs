@@ -1,5 +1,5 @@
 // SigmaOS Desktop Input Method Manager
-// SigmaOS-native component's input method framework and Omarchy's IME utilities
+// SigmaOS-native component's input method framework and SigmaOS's IME utilities
 
 use std::collections::HashMap;
 

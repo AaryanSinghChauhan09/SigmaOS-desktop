@@ -1,4 +1,4 @@
-// SigmaOS Omarchy-inspired workspace and control models.
+// SigmaOS SigmaOS-inspired workspace and control models.
 //
 // These models are not connected to a verified desktop session. Device state
 // starts unknown and operations fail when their real runtime backend is absent.
@@ -11,7 +11,7 @@ use alloc::vec;
 use alloc::vec::Vec;
 
 // ============================================================================
-// 1. Omarchy Scratchpad & Dropdown HUD Manager
+// 1. SigmaOS Scratchpad & Dropdown HUD Manager
 // ============================================================================
 
 /// Animation state of a scratchpad dropdown
@@ -36,19 +36,19 @@ pub struct ScratchpadInstance {
 }
 
 /// Scratchpad orchestrator
-pub struct OmarchyScratchpadManager {
+pub struct SigmaOSScratchpadManager {
     pub scratchpads: BTreeMap<String, ScratchpadInstance>,
     pub active_scratchpad: Option<String>,
 }
 
-impl OmarchyScratchpadManager {
+impl SigmaOSScratchpadManager {
     pub fn new() -> Self {
         let mut mgr = Self {
             scratchpads: BTreeMap::new(),
             active_scratchpad: None,
         };
 
-        // Standard Omarchy default scratchpads
+        // Standard SigmaOS default scratchpads
         mgr.register_scratchpad(
             "terminal",
             "ghostty --class=scratchpad-term",
@@ -155,14 +155,14 @@ pub struct AudioSink {
     pub is_default: bool,
 }
 
-/// Omarchy Audio & MPRIS Media Controller
-pub struct OmarchyAudioMediaController {
+/// SigmaOS Audio & MPRIS Media Controller
+pub struct SigmaOSAudioMediaController {
     pub sinks: Vec<AudioSink>,
     pub playback_status: PlaybackStatus,
     pub current_track: Option<MediaTrackMetadata>,
 }
 
-impl OmarchyAudioMediaController {
+impl SigmaOSAudioMediaController {
     pub fn new() -> Self {
         Self {
             // Empty until an audio/MPRIS backend supplies observed devices.
@@ -224,9 +224,9 @@ pub struct ScreenRectangle {
 }
 
 /// Instant Screen Capture & OCR Pipeline
-pub struct OmarchyCaptureOcrEngine;
+pub struct SigmaOSCaptureOcrEngine;
 
-impl OmarchyCaptureOcrEngine {
+impl SigmaOSCaptureOcrEngine {
     pub fn new() -> Self {
         Self
     }
@@ -267,7 +267,7 @@ pub enum PowerSource {
 }
 
 /// Dynamic power profile governor & lithium battery longevity limiter
-pub struct OmarchyPowerGovernor {
+pub struct SigmaOSPowerGovernor {
     pub current_source: Option<PowerSource>,
     pub battery_charge_percent: Option<u8>,
     pub current_profile: Option<PowerProfile>,
@@ -275,7 +275,7 @@ pub struct OmarchyPowerGovernor {
     pub is_threshold_active: bool,
 }
 
-impl OmarchyPowerGovernor {
+impl SigmaOSPowerGovernor {
     pub fn new() -> Self {
         Self {
             current_source: None,
@@ -338,7 +338,7 @@ pub enum TilingAlgorithm {
 }
 
 /// Smart tiling layout calculation engine
-pub struct OmarchyTilingLayoutEngine {
+pub struct SigmaOSTilingLayoutEngine {
     pub algorithm: TilingAlgorithm,
     pub screen_width: u32,
     pub screen_height: u32,
@@ -347,7 +347,7 @@ pub struct OmarchyTilingLayoutEngine {
     pub master_ratio: f32, // e.g. 0.55 for 55% screen width
 }
 
-impl OmarchyTilingLayoutEngine {
+impl SigmaOSTilingLayoutEngine {
     pub fn new(width: u32, height: u32) -> Self {
         Self {
             algorithm: TilingAlgorithm::Dwindle,
@@ -477,23 +477,23 @@ impl OmarchyTilingLayoutEngine {
 // Unified Suite Coordinator
 // ============================================================================
 
-/// Unified coordinator for Omarchy Linux dynamic workspace suite
-pub struct OmarchyDynamicWorkspaceSuite {
-    pub scratchpads: OmarchyScratchpadManager,
-    pub audio: OmarchyAudioMediaController,
-    pub capture: OmarchyCaptureOcrEngine,
-    pub power: OmarchyPowerGovernor,
-    pub layout: OmarchyTilingLayoutEngine,
+/// Unified coordinator for SigmaOS Linux dynamic workspace suite
+pub struct SigmaOSDynamicWorkspaceSuite {
+    pub scratchpads: SigmaOSScratchpadManager,
+    pub audio: SigmaOSAudioMediaController,
+    pub capture: SigmaOSCaptureOcrEngine,
+    pub power: SigmaOSPowerGovernor,
+    pub layout: SigmaOSTilingLayoutEngine,
 }
 
-impl OmarchyDynamicWorkspaceSuite {
+impl SigmaOSDynamicWorkspaceSuite {
     pub fn new(display_width: u32, display_height: u32) -> Self {
         Self {
-            scratchpads: OmarchyScratchpadManager::new(),
-            audio: OmarchyAudioMediaController::new(),
-            capture: OmarchyCaptureOcrEngine::new(),
-            power: OmarchyPowerGovernor::new(),
-            layout: OmarchyTilingLayoutEngine::new(display_width, display_height),
+            scratchpads: SigmaOSScratchpadManager::new(),
+            audio: SigmaOSAudioMediaController::new(),
+            capture: SigmaOSCaptureOcrEngine::new(),
+            power: SigmaOSPowerGovernor::new(),
+            layout: SigmaOSTilingLayoutEngine::new(display_width, display_height),
         }
     }
 }
@@ -509,7 +509,7 @@ mod tests {
 
     #[test]
     fn test_scratchpad_toggle() {
-        let mut sp_mgr = OmarchyScratchpadManager::new();
+        let mut sp_mgr = SigmaOSScratchpadManager::new();
         assert_eq!(sp_mgr.active_scratchpad, None);
 
         assert_eq!(
@@ -529,7 +529,7 @@ mod tests {
 
     #[test]
     fn test_audio_and_mpris() {
-        let mut audio = OmarchyAudioMediaController::new();
+        let mut audio = SigmaOSAudioMediaController::new();
         assert!(audio.set_volume(75).is_err());
         assert!(audio.toggle_playback().is_err());
 
@@ -558,7 +558,7 @@ mod tests {
 
     #[test]
     fn capture_fails_closed_without_a_display_backend() {
-        let capture = OmarchyCaptureOcrEngine::new();
+        let capture = SigmaOSCaptureOcrEngine::new();
         let rect = ScreenRectangle {
             x: 0,
             y: 0,
@@ -577,7 +577,7 @@ mod tests {
 
     #[test]
     fn test_power_governor() {
-        let mut gov = OmarchyPowerGovernor::new();
+        let mut gov = SigmaOSPowerGovernor::new();
         assert_eq!(gov.current_profile, None);
         assert!(!gov.should_stop_charging());
 
@@ -598,7 +598,7 @@ mod tests {
 
     #[test]
     fn test_tiling_layouts() {
-        let mut engine = OmarchyTilingLayoutEngine::new(1920, 1080);
+        let mut engine = SigmaOSTilingLayoutEngine::new(1920, 1080);
         let geoms_1 = engine.calculate_layout(1);
         assert_eq!(geoms_1.len(), 1);
 

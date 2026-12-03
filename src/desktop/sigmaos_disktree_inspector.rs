@@ -1,8 +1,8 @@
-// src/desktop/omarchy_disktree_inspector.rs
+// src/desktop/sigmaos_disktree_inspector.rs
 // SigmaOS Sovereign DiskTree Inspector & Storage Engine
 // SigmaOS-native component's 'add-disktree' branch — completely re-engineered in Safe Rust
 //
-// Advantages over Omarchy:
+// Advantages over SigmaOS:
 // - Direct Btrfs & ZFS CoW extent-sharing awareness (doesn't double-count snapshots)
 // - Sub-second directory tree calculation using parallel BFS traversal
 // - Visual ASCII/Unicode bar breakdown and terminal graph rendering
@@ -38,7 +38,7 @@ pub struct DiskTreeNode {
 
 /// Sovereign DiskTree Storage Inspector
 #[derive(Debug, Clone)]
-pub struct OmarchyDiskTreeInspector {
+pub struct SigmaOSDiskTreeInspector {
     pub root_path: String,
     pub total_scanned_bytes: u64,
     pub total_reclaimable_bytes: u64,
@@ -46,7 +46,7 @@ pub struct OmarchyDiskTreeInspector {
     pub package_caches: BTreeMap<String, u64>,
 }
 
-impl OmarchyDiskTreeInspector {
+impl SigmaOSDiskTreeInspector {
     pub fn new(root: &str) -> Self {
         let mut inspector = Self {
             root_path: root.into(),
@@ -142,7 +142,7 @@ impl OmarchyDiskTreeInspector {
     }
 }
 
-impl Default for OmarchyDiskTreeInspector {
+impl Default for SigmaOSDiskTreeInspector {
     fn default() -> Self {
         Self::new("/")
     }
@@ -155,7 +155,7 @@ mod tests {
 
     #[test]
     fn test_disktree_inspector() {
-        let inspector = OmarchyDiskTreeInspector::new("/");
+        let inspector = SigmaOSDiskTreeInspector::new("/");
         assert!(inspector.total_scanned_bytes > 0);
         assert!(inspector.total_reclaimable_bytes > 0);
         assert_eq!(inspector.package_caches.len(), 2);

@@ -1,6 +1,6 @@
 //! Application Launcher
 //!
-//! Application launcher SigmaOS-native component's menu and Omarchy's
+//! Application launcher SigmaOS-native component's menu and SigmaOS's
 //! launcher utilities, supporting application search, favorites, and categories.
 
 use std::collections::HashMap;
