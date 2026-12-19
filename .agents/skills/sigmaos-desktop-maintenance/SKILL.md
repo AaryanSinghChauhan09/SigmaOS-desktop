@@ -1,6 +1,6 @@
 ---
 name: sigmaos-desktop-maintenance
-description: Maintain SigmaOS-desktop (system): Maintain SigmaOS-desktop implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-desktop (system): Maintain SigmaOS-desktop implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-desktop Maintenance & Parity Skill
