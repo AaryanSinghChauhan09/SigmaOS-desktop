@@ -7,3 +7,7 @@ language="rust"
 [swap]
 category = "desktop-environment"
 variant = "SigmaOS-desktop"
+
+[maturity]
+status = "Scaffold"
+test_evidence = "cargo test"
