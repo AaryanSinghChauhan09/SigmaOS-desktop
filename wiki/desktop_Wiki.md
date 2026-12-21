@@ -1,6 +1,6 @@
 # SigmaOS-desktop Component Wiki
 
-SigmaOS SigmaOS-desktop component
+Desktop environment component for SigmaOS — currently a minimal scaffold; see STATUS.md for maturity
 
 ## Overview
 
