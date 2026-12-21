@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS-desktop — SigmaOS component
+- **Description:** Desktop environment component for SigmaOS — currently a minimal scaffold; see STATUS.md for maturity
 - **Category / Domain:** `system` (Desktop Environment, Wayland, Display & Theming)
 - **Primary Language:** `Rust` · **Source Files:** 1 (55 non-empty LOC) · **Dedicated Test Files:** 0
 - **Rust Safety Guard (`#![forbid(unsafe_code)]`):** Yes
