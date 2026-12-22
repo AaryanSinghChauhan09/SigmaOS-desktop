@@ -6,9 +6,9 @@ Desktop environment component for SigmaOS — currently a minimal scaffold; see 
 
 SigmaOS-desktop is a SigmaOS component. **Language:** rust · **Tier:** 1
 
-**Provides:** (none declared)
+**Provides:** `wayland-compositor`, `desktop-shell`
 
-**Depends on:** (none)
+**Depends on:** `SigmaOS-kernel` `SigmaOS-system`
 
 **License:** GPL-3.0-or-later · **Maturity:** Implemented
 

@@ -11,8 +11,8 @@
 
 ## 2. Connections
 
-- **Provides:** None declared
-- **Depends On:** None declared
+- **Provides:** wayland-compositor, desktop-shell
+- **Depends On:** SigmaOS-kernel, SigmaOS-system
 
 ## 3. AI Agent Rules & Competitor Parity
 

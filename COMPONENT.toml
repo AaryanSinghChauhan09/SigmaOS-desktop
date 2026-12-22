@@ -8,6 +8,10 @@ language="rust"
 category = "desktop-environment"
 variant = "SigmaOS-desktop"
 
+[contract]
+provides = ["wayland-compositor", "desktop-shell"]
+depends_on = ["SigmaOS-kernel", "SigmaOS-system"]
+
 [maturity]
 status = "Scaffold"
 test_evidence = "cargo test"
