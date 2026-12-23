@@ -1,11 +1,11 @@
 [package]
 name="sigmaos-desktop"
-version="0.1.0"
+version="0.2.0"
 edition="2021"
 license="GPL-3.0-or-later"
-description="Desktop environment component for SigmaOS — currently a minimal scaffold; see STATUS.md for maturity"
+description="Desktop environment component for SigmaOS — currently a Hyprland session helper — doctor, config validation, wallpaper, theme, lock/idle"
 [[bin]]
 name="sigmaos-desktop"
 path="src/main.rs"
 [dependencies]
-serde={version="1.0",features=["derive"]}
+

@@ -1,6 +1,6 @@
 [component]
 name="SigmaOS-desktop"
-description = "Desktop environment component for SigmaOS — currently a minimal scaffold; see STATUS.md for maturity"
+description = "Desktop session helper for SigmaOS — Hyprland session doctor, config validation, wallpaper/theme management, lock/idle, session info (compositor itself is SigmaOS-wayland-compositor)"
 tier=1
 language="rust"
 
@@ -9,9 +9,10 @@ category = "desktop-environment"
 variant = "SigmaOS-desktop"
 
 [contract]
-provides = ["wayland-compositor", "desktop-shell"]
+provides = ["desktop-shell", "session-manager", "sigmaos-desktop"]
 depends_on = ["SigmaOS-kernel", "SigmaOS-system"]
 
 [maturity]
-status = "Scaffold"
+status = "Implemented"
+next_milestone = "quickshell panel integration, per-monitor wallpaper, theme pack installer"
 test_evidence = "cargo test"

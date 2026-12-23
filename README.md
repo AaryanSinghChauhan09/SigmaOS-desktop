@@ -1,11 +1,34 @@
 # SigmaOS-desktop
 
-- **Description:** Desktop environment component for SigmaOS — currently a minimal scaffold; see STATUS.md for maturity
-- **Language:** rust · **Maturity:** Scaffold
-- **Implementation:** Rust crate — 1 source file(s), ~56 non-empty LOC
+- **Description:** Desktop session helper for SigmaOS — Hyprland session doctor, config validation, wallpaper/theme management, lock/idle, session info (compositor itself is SigmaOS-wayland-compositor)
+- **Language:** rust · **Maturity:** Implemented
+- **Implementation:** Rust crate — 1 source file(s), ~477 non-empty LOC
 - **Tests:** inline/unit tests detected
-- **Provides:** `wayland-compositor`, `desktop-shell`
+- **Provides:** `desktop-shell`, `session-manager`, `sigmaos-desktop`
 - **Depends on:** `SigmaOS-kernel`, `SigmaOS-system`
+
+## CLI
+
+```
+sigmaos-desktop — SigmaOS desktop session & shell helper
+
+USAGE:
+    sigmaos-desktop doctor                 Check session prerequisites
+    sigmaos-desktop check-config [dir]     Validate hyprland config (default: ~/.config/hypr)
+    sigmaos-desktop wallpaper <image>      Set wallpaper (swww)
+    sigmaos-desktop theme <file>           Apply colors.conf theme file
+    sigmaos-desktop lock                   Lock the session (hyprlock)
+    sigmaos-desktop idle                   Start idle daemon (hypridle)
+    sigmaos-desktop info                   Session environment summary
+    sigmaos-desktop --help | --version
+
+Config dir resolution: $SIGMAOS_HYPR_CONFIG, else $XDG_CONFIG_HOME/hypr,
+else ~/.config/hypr.
+```
+
+## Next milestone
+
+quickshell panel integration, per-monitor wallpaper, theme pack installer
 
 ## Test evidence
 
@@ -15,13 +38,14 @@ cargo test
 
 ```sh
 cargo build --release
-cargo run --release --
+cargo run --release -- --help
 # or install: cargo install --path .
 ```
 
 ## What's next
 
-- Implement the declared `[contract] provides` surface with real, tested code — no placeholders (see AGENTS.md).
+- Declared next milestone: quickshell panel integration, per-monitor wallpaper, theme pack installer
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
 - Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
 ## Build & Test
