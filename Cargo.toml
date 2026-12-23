@@ -4,7 +4,7 @@ version="0.2.0"
 edition="2021"
 license="GPL-3.0-or-later"
 repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-desktop"
-description="Desktop environment component for SigmaOS — currently a Hyprland session helper — doctor, config validation, wallpaper, theme, lock/idle"
+description="Desktop session helper for SigmaOS — Hyprland session doctor, config validation, wallpaper/theme management, lock/idle, session info (compositor itself is SigmaOS-wayland-compositor)"
 [[bin]]
 name="sigmaos-desktop"
 path="src/main.rs"
