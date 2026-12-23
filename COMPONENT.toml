@@ -1,6 +1,7 @@
 [component]
 name="SigmaOS-desktop"
 description = "Desktop session helper for SigmaOS — Hyprland session doctor, config validation, wallpaper/theme management, lock/idle, session info (compositor itself is SigmaOS-wayland-compositor)"
+license = "GPL-3.0-or-later"
 tier=1
 language="rust"
 
