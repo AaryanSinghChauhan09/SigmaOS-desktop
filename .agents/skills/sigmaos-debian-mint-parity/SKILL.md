@@ -10,8 +10,8 @@ Apply this skill when aligning `SigmaOS-desktop` (`Desktop Environment, Wayland,
 ## 1. Domain Parity Benchmarks (Internal Reference Only)
 
 - **Debian Benchmark:** Debian Desktop Tasks (`tasksel`), XDG Base Directory compliance, and PipeWire + WirePlumber audio
-- **Linux Mint Benchmark:** Linux Mint Cinnamon/XApp ergonomics, `mintdesktop`, `mintwelcome` first-run polish, and cohesive Mint-Y theming
-- **Contract:** `provides`: `wayland-compositor`, `desktop-shell` · `depends_on`: `SigmaOS-kernel`, `SigmaOS-system`
+- **Linux Mint Benchmark:** Linux Mint Cinnamon/XApp (`mintwelcome`), Pop!_OS `COSMIC`/`pop-shell`/`hidpi-daemon`, and Bodhi `Moksha`/low-RAM ergonomics
+- **Contract:** `provides`: `desktop-shell`, `session-manager`, `sigmaos-desktop` · `depends_on`: `SigmaOS-kernel`, `SigmaOS-system`
 
 ## 2. Packaging, FHS & Identity Rules
 
