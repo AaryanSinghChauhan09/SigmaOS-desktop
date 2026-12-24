@@ -2,7 +2,7 @@
 
 Welcome to the SigmaOS-desktop documentation.
 
-Desktop environment component for SigmaOS — currently a minimal scaffold; see STATUS.md for maturity.
+Desktop session helper for SigmaOS — Hyprland session doctor, config validation, wallpaper/theme management, lock/idle, session info (compositor itself is SigmaOS-wayland-compositor).
 
 ## Pages
 

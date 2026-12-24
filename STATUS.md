@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Desktop environment component for SigmaOS — currently a minimal scaffold; see STATUS.md for maturity
+- **Description:** Desktop session helper for SigmaOS — Hyprland session doctor, config validation, wallpaper/theme management, lock/idle, session info (compositor itself is SigmaOS-wayland-compositor)
 - **Category / Domain:** `system` (Desktop Environment, Wayland, Display & Theming)
 - **Primary Language:** `Rust` · **Source Files:** 1 (55 non-empty LOC) · **Dedicated Test Files:** 0
 - **Rust Safety Guard (`#![forbid(unsafe_code)]`):** Yes
